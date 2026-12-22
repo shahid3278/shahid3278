@@ -23,6 +23,11 @@ Track job applications, filter results and review each stage change. I used AI a
 </td>
 <td width="50%" valign="top">
 
+### [StockFlow](https://github.com/shahid3278/stockflow-spring-boot)
+An AI-assisted Java and Spring Boot learning project exploring how to prevent overselling when two orders compete for the last units in stock.
+
+[Two-minute demo](https://github.com/shahid3278/stockflow-spring-boot#two-minute-demo) | [Stock allocation and cancellation](https://github.com/shahid3278/stockflow-spring-boot#how-allocation-works)
+
 ### [NursingDisha AI](https://github.com/shahid3278/nursingdisha-ai)
 
 A FastAPI chatbot that retrieves relevant passages before generating a response. The Python pipeline uses sentence embeddings and ChromaDB to find context for a question.
